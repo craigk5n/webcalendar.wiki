@@ -45,6 +45,6 @@ Feature List
 How-Tos
 ------------------
 
-* [Setting up an event calendar](Setting Up An Event Calendar): This is a simple guide to configuring your WebCalendar installation for use as an event calendar.
-* [Setting up multiple public calendars](Setup Multiple Public Calendars): This allows you to create more than one event calendar on a single WebCalendar installation.
-* [Updating a translation](Updating a Translation): This guide shows how to update a WebCalendar translation and make it available to others.
+* [[Setting up an event calendar|Setting Up An Event Calendar]]: This is a simple guide to configuring your WebCalendar installation for use as an event calendar.
+* [[Setting up multiple public calendars|Setup Multiple Public Calendars]]: This allows you to create more than one event calendar on a single WebCalendar installation.
+* [[Updating a translation|Updating a Translation]]: This guide shows how to update a WebCalendar translation and make it available to others.

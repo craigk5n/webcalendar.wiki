@@ -4,7 +4,7 @@ WebCalendar is a web-based calendar application. It is a feature-rich and reliab
 
 Security Notice
 ------------------
-Various version of WebCalendar have been found to have security vulnerabilities, some of them severe.  **Any version prior to 1.2.5 is vulnerable and should be updated as soon as possible if it is publicly accessible.** 
+Various version of WebCalendar have been found to have security vulnerabilities, some of them severe.  **Any version prior to 1.2.8 is vulnerable and should be updated as soon as possible if it is publicly accessible.** 
 
 Installation & Documentation
 ------------------

@@ -1,4 +1,4 @@
-While WebCalendar 1.2 supports more than one event calendar (using public-enabled nonuser calendars), this guide will show you how to setup a single event calendar.
+While WebCalendar supports more than one event calendar (using public-enabled nonuser calendars), this guide will show you how to setup a single event calendar (which is easier).
 
 1. Install WebCalendar following the procedures in WebCalendar System Administrator's Guide. Important Note: You cannot choose HTTP Authentication during the install if you want to use an event calendar.
 * Login as an admin user. The default admin user after installation has a username of 'admin' and password of 'admin'.

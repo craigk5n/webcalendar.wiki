@@ -3,7 +3,7 @@ Updating a translation of WebCalendar is actually pretty simple. Just open up th
         # Example translation
         Hello: Hola
 
-Be sure to start with the most recent version of the translation.  You can download the most recent 1.2.X verison of the translations from the [CVS web interface](http://webcalendar.cvs.sourceforge.net/viewvc/webcalendar/webcalendar/translations/?pathrev=REL_1_2).
+Be sure to start with the most recent version of the translation.  You can download the most recent verison of the translations from the [github repo](https://github.com/craigk5n/webcalendar/tree/master/translations).
 
 Missing translations may be marked with a "<< MISSING >>" note. and typically the English version of the translation will also be included on the following line (as in the example below where the word "Edit" has not yet been translated).:
 

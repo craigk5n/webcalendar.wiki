@@ -16,7 +16,7 @@ Most users will want to start here.
 
 System Requirements
 ------------------
-* PHP 5.3 or later; PHP 7 support in development code
+* PHP 7.X; PHP 5.3 may be supported but is no longer tested against
 * A database and the associated PHP database driver.  For example, to use MySQL your PHP will need to have the PHP MySQL module enabled.  (The WebCalendar installer will detect which database drivers are configured for your PHP installation.)  You will need to know the database name, login and password to complete the install.
 * Access to a cron-like system to enable email notification reminders (see [install instructions](htmlpreview.github.io/?https://github.com/craigk5n/webcalendar/blob/master/docs/WebCalendar-SysAdmin.html?#reminders) for details).
 
